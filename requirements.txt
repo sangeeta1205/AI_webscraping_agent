@@ -1,0 +1,6 @@
+# Core dependencies
+streamlit
+scrapegraph-py
+
+# Environment management
+python-dotenv
